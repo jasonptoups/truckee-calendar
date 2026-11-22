@@ -1649,6 +1649,19 @@ LOCATION: -   Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=24
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Special Meeting of the Truckee Town Council
+DTSTART;TZID=America/Los_Angeles:20261123T170000
+DTEND;TZID=America/Los_Angeles:20261123T220000
+DTSTAMP;TZID=America/Los_Angeles:20261118T161430
+UID:1903
+SEQUENCE:0
+DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1903
+LAST-MODIFIED;TZID=America/Los_Angeles:20261118T161430
+LOCATION:<p>1013 Perry Ranch Road&nbsp\;<br>Fredericksburg\, TX</p> - 1018
+ 3 Truckee Airport Road  Truckee CA 96161
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=24
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Thanksgiving Day Holiday Closure
 DTSTART;VALUE=DATE:20291123
 DTEND;VALUE=DATE:20291123
@@ -2174,6 +2187,19 @@ SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
 LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
 LOCATION: -   Truckee CA 96161
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=31
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Special Meeting of the Truckee Town Council
+DTSTART;TZID=America/Los_Angeles:20261123T170000
+DTEND;TZID=America/Los_Angeles:20261123T220000
+DTSTAMP;TZID=America/Los_Angeles:20261118T161430
+UID:1903
+SEQUENCE:0
+DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1903
+LAST-MODIFIED;TZID=America/Los_Angeles:20261118T161430
+LOCATION:<p>1013 Perry Ranch Road&nbsp\;<br>Fredericksburg\, TX</p> - 1018
+ 3 Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=31
 END:VEVENT
 BEGIN:VEVENT
@@ -5321,6 +5347,19 @@ LOCATION:<p id="isPasted">&nbsp\;The Council Chambers at Truckee Town Hall
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Historic Preservation Workshop
+DTSTART;TZID=America/Los_Angeles:20261208T173000
+DTEND;TZID=America/Los_Angeles:20261208T193000
+DTSTAMP;TZID=America/Los_Angeles:20261116T160002
+UID:1914
+SEQUENCE:0
+DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1914
+LAST-MODIFIED;TZID=America/Los_Angeles:20261116T160002
+LOCATION:<p>The Council Chambers at Truckee Town Hall</p> - 10183 Truckee 
+ Airport Road  Truckee CA 96161
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Notice of Cancelation of the Truckee Town Council\, Redevelopment 
  Successor Agency\, and Financing Authority Meeting
 DTSTART;TZID=America/Los_Angeles:20261208T170000
@@ -5423,52 +5462,27 @@ BEGIN:VEVENT
 SUMMARY:Special Meeting of the Truckee Town Council
 DTSTART;TZID=America/Los_Angeles:20261123T170000
 DTEND;TZID=America/Los_Angeles:20261123T220000
-DTSTAMP;TZID=America/Los_Angeles:20261103T154743
+DTSTAMP;TZID=America/Los_Angeles:20261118T161430
 UID:1903
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1903
-LAST-MODIFIED;TZID=America/Los_Angeles:20261103T154743
-LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
+LAST-MODIFIED;TZID=America/Los_Angeles:20261118T161430
+LOCATION:<p>1013 Perry Ranch Road&nbsp\;<br>Fredericksburg\, TX</p> - 1018
+ 3 Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Zoning Administrator Meeting 
-DTSTART;TZID=America/Los_Angeles:20261118T130000
-DTEND;TZID=America/Los_Angeles:20261118T140000
-DTSTAMP;TZID=America/Los_Angeles:20240411T135555
-UID:1216
+SUMMARY:Special Meeting of the Truckee Library Joint Powers Authority 
+DTSTART;TZID=America/Los_Angeles:20261123T140000
+DTEND;TZID=America/Los_Angeles:20261123T160000
+DTSTAMP;TZID=America/Los_Angeles:20261117T154009
+UID:1915
 SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1216
-LAST-MODIFIED;TZID=America/Los_Angeles:20240411T135555
-LOCATION:<p>The Prosser Room at Truckee Town Hall</p> - 10183 Truckee Airp
- ort Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Truckee Library Joint Powers Authority Meeting
-DTSTART;TZID=America/Los_Angeles:20261118T130000
-DTEND;TZID=America/Los_Angeles:20261118T150000
-DTSTAMP;TZID=America/Los_Angeles:20261113T121038
-UID:1824
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1824
-LAST-MODIFIED;TZID=America/Los_Angeles:20261113T121038
+DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1915
+LAST-MODIFIED;TZID=America/Los_Angeles:20261117T154009
 LOCATION:<p><u>Additional Location:</u><br>Nevada County - Eric Rood Gover
  nment Center&nbsp\;<br>Northstar Conference Room&nbsp\;<br>950 Maidu Avenu
  e<br>Nevada City\, CA</p> - 10183 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Planning Commission Meeting
-DTSTART;TZID=America/Los_Angeles:20261117T170000
-DTEND;TZID=America/Los_Angeles:20261117T220000
-DTSTAMP;TZID=America/Los_Angeles:20261112T105542
-UID:1164
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1164
-LAST-MODIFIED;TZID=America/Los_Angeles:20261112T105542
-LOCATION:<p>The Council Chambers at Truckee Town Hall.&nbsp\;</p> - 10183 
- Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
 END:VEVENT
 BEGIN:VEVENT
@@ -6645,6 +6659,19 @@ LOCATION:<p id="isPasted">&nbsp\;The Council Chambers at Truckee Town Hall
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=34
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Historic Preservation Workshop
+DTSTART;TZID=America/Los_Angeles:20261208T173000
+DTEND;TZID=America/Los_Angeles:20261208T193000
+DTSTAMP;TZID=America/Los_Angeles:20261116T160002
+UID:1914
+SEQUENCE:0
+DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1914
+LAST-MODIFIED;TZID=America/Los_Angeles:20261116T160002
+LOCATION:<p>The Council Chambers at Truckee Town Hall</p> - 10183 Truckee 
+ Airport Road  Truckee CA 96161
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=34
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Zoning Administrator Meeting 
 DTSTART;TZID=America/Los_Angeles:20261202T130000
 DTEND;TZID=America/Los_Angeles:20261202T140000
@@ -6670,29 +6697,16 @@ LOCATION: -   Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=34
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Zoning Administrator Meeting 
-DTSTART;TZID=America/Los_Angeles:20261118T130000
-DTEND;TZID=America/Los_Angeles:20261118T140000
-DTSTAMP;TZID=America/Los_Angeles:20240411T135555
-UID:1216
+SUMMARY:Special Meeting of the Truckee Town Council
+DTSTART;TZID=America/Los_Angeles:20261123T170000
+DTEND;TZID=America/Los_Angeles:20261123T220000
+DTSTAMP;TZID=America/Los_Angeles:20261118T161430
+UID:1903
 SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1216
-LAST-MODIFIED;TZID=America/Los_Angeles:20240411T135555
-LOCATION:<p>The Prosser Room at Truckee Town Hall</p> - 10183 Truckee Airp
- ort Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=34
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Planning Commission Meeting
-DTSTART;TZID=America/Los_Angeles:20261117T170000
-DTEND;TZID=America/Los_Angeles:20261117T220000
-DTSTAMP;TZID=America/Los_Angeles:20261112T105542
-UID:1164
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1164
-LAST-MODIFIED;TZID=America/Los_Angeles:20261112T105542
-LOCATION:<p>The Council Chambers at Truckee Town Hall.&nbsp\;</p> - 10183 
- Truckee Airport Road  Truckee CA 96161
+DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1903
+LAST-MODIFIED;TZID=America/Los_Angeles:20261118T161430
+LOCATION:<p>1013 Perry Ranch Road&nbsp\;<br>Fredericksburg\, TX</p> - 1018
+ 3 Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=34
 END:VEVENT
 BEGIN:VEVENT
@@ -8328,6 +8342,19 @@ LOCATION: -   Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=39
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Special Meeting of the Truckee Town Council
+DTSTART;TZID=America/Los_Angeles:20261123T170000
+DTEND;TZID=America/Los_Angeles:20261123T220000
+DTSTAMP;TZID=America/Los_Angeles:20261118T161430
+UID:1903
+SEQUENCE:0
+DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1903
+LAST-MODIFIED;TZID=America/Los_Angeles:20261118T161430
+LOCATION:<p>1013 Perry Ranch Road&nbsp\;<br>Fredericksburg\, TX</p> - 1018
+ 3 Truckee Airport Road  Truckee CA 96161
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=39
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Thanksgiving Day Holiday Closure
 DTSTART;VALUE=DATE:20291123
 DTEND;VALUE=DATE:20291123
@@ -9396,6 +9423,19 @@ SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1797
 LAST-MODIFIED;TZID=America/Los_Angeles:20261103T154705
 LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=45
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Special Meeting of the Truckee Town Council
+DTSTART;TZID=America/Los_Angeles:20261123T170000
+DTEND;TZID=America/Los_Angeles:20261123T220000
+DTSTAMP;TZID=America/Los_Angeles:20261118T161430
+UID:1903
+SEQUENCE:0
+DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1903
+LAST-MODIFIED;TZID=America/Los_Angeles:20261118T161430
+LOCATION:<p>1013 Perry Ranch Road&nbsp\;<br>Fredericksburg\, TX</p> - 1018
+ 3 Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=45
 END:VEVENT
 BEGIN:VEVENT
