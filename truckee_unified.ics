@@ -234,18 +234,6 @@ URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=25
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
 DTSTART;VALUE=DATE:20291123
 DTEND;VALUE=DATE:20291123
 DTSTAMP;TZID=America/Los_Angeles:20260120T120833
@@ -486,18 +474,6 @@ URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
 DTSTART;VALUE=DATE:20291123
 DTEND;VALUE=DATE:20291123
 DTSTAMP;TZID=America/Los_Angeles:20260120T120833
@@ -726,26 +702,14 @@ URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=44
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Truckee Home Access Program Buyer Workshop
-DTSTART;TZID=America/Los_Angeles:20261207T180000
-DTEND;TZID=America/Los_Angeles:20261207T190000
-DTSTAMP;TZID=America/Los_Angeles:20260212T122618
+DTSTART;TZID=America/Los_Angeles:20261214T180000
+DTEND;TZID=America/Los_Angeles:20261214T190000
+DTSTAMP;TZID=America/Los_Angeles:20261124T110412
 UID:1842
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1842
-LAST-MODIFIED;TZID=America/Los_Angeles:20260212T122618
+LAST-MODIFIED;TZID=America/Los_Angeles:20261124T110412
 LOCATION: -     
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=44
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
-LOCATION: -   Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=44
 END:VEVENT
 BEGIN:VEVENT
@@ -978,18 +942,6 @@ URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
 DTSTART;VALUE=DATE:20291123
 DTEND;VALUE=DATE:20291123
 DTSTAMP;TZID=America/Los_Angeles:20260120T120833
@@ -1213,18 +1165,6 @@ UID:1679
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1679
 LAST-MODIFIED;TZID=America/Los_Angeles:20260120T121026
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=29
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
 LOCATION: -   Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=29
 END:VEVENT
@@ -1628,37 +1568,12 @@ BEGIN:VEVENT
 SUMMARY:Public Art Commission of Truckee Meeting
 DTSTART;TZID=America/Los_Angeles:20261201T160000
 DTEND;TZID=America/Los_Angeles:20261201T180000
-DTSTAMP;TZID=America/Los_Angeles:20250325T100524
+DTSTAMP;TZID=America/Los_Angeles:20261125T102335
 UID:698
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=698
-LAST-MODIFIED;TZID=America/Los_Angeles:20250325T100524
+LAST-MODIFIED;TZID=America/Los_Angeles:20261125T102335
 LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=24
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=24
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Special Meeting of the Truckee Town Council
-DTSTART;TZID=America/Los_Angeles:20261123T170000
-DTEND;TZID=America/Los_Angeles:20261123T220000
-DTSTAMP;TZID=America/Los_Angeles:20261118T161430
-UID:1903
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1903
-LAST-MODIFIED;TZID=America/Los_Angeles:20261118T161430
-LOCATION:<p>1013 Perry Ranch Road&nbsp\;<br>Fredericksburg\, TX</p> - 1018
- 3 Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=24
 END:VEVENT
 BEGIN:VEVENT
@@ -1886,18 +1801,6 @@ UID:1679
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1679
 LAST-MODIFIED;TZID=America/Los_Angeles:20260120T121026
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
 LOCATION: -   Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=30
 END:VEVENT
@@ -2167,43 +2070,18 @@ URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=31
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Truckee Home Access Program Buyer Workshop
-DTSTART;TZID=America/Los_Angeles:20261207T180000
-DTEND;TZID=America/Los_Angeles:20261207T190000
-DTSTAMP;TZID=America/Los_Angeles:20260212T122618
+DTSTART;TZID=America/Los_Angeles:20261214T180000
+DTEND;TZID=America/Los_Angeles:20261214T190000
+DTSTAMP;TZID=America/Los_Angeles:20261124T110412
 UID:1842
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1842
-LAST-MODIFIED;TZID=America/Los_Angeles:20260212T122618
+LAST-MODIFIED;TZID=America/Los_Angeles:20261124T110412
 LOCATION: -     
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=31
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=31
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Special Meeting of the Truckee Town Council
-DTSTART;TZID=America/Los_Angeles:20261123T170000
-DTEND;TZID=America/Los_Angeles:20261123T220000
-DTSTAMP;TZID=America/Los_Angeles:20261118T161430
-UID:1903
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1903
-LAST-MODIFIED;TZID=America/Los_Angeles:20261118T161430
-LOCATION:<p>1013 Perry Ranch Road&nbsp\;<br>Fredericksburg\, TX</p> - 1018
- 3 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=31
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
 DTSTART;VALUE=DATE:20291123
 DTEND;VALUE=DATE:20291123
 DTSTAMP;TZID=America/Los_Angeles:20260120T120833
@@ -2427,18 +2305,6 @@ UID:1679
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1679
 LAST-MODIFIED;TZID=America/Los_Angeles:20260120T121026
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=32
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
 LOCATION: -   Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=32
 END:VEVENT
@@ -2672,18 +2538,6 @@ URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=28
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=28
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
 DTSTART;VALUE=DATE:20291123
 DTEND;VALUE=DATE:20291123
 DTSTAMP;TZID=America/Los_Angeles:20260120T120833
@@ -2912,18 +2766,6 @@ URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=33
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=33
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
 DTSTART;VALUE=DATE:20291123
 DTEND;VALUE=DATE:20291123
 DTSTAMP;TZID=America/Los_Angeles:20260120T120833
@@ -3147,18 +2989,6 @@ UID:1679
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1679
 LAST-MODIFIED;TZID=America/Los_Angeles:20260120T121026
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=47
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
 LOCATION: -   Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=47
 END:VEVENT
@@ -5322,6 +5152,18 @@ LOCATION:<p>The Council Chambers at Truckee Town Hall.&nbsp\;</p> - 10183
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Truckee Home Access Program Buyer Workshop
+DTSTART;TZID=America/Los_Angeles:20261214T180000
+DTEND;TZID=America/Los_Angeles:20261214T190000
+DTSTAMP;TZID=America/Los_Angeles:20261124T110412
+UID:1842
+SEQUENCE:0
+DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1842
+LAST-MODIFIED;TZID=America/Los_Angeles:20261124T110412
+LOCATION: -     
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Truckee Tahoe Homeless Advisory Coalition Meeting
 DTSTART;TZID=America/Los_Angeles:20261209T170000
 DTEND;TZID=America/Los_Angeles:20261209T190000
@@ -5373,18 +5215,6 @@ LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Truckee Home Access Program Buyer Workshop
-DTSTART;TZID=America/Los_Angeles:20261207T180000
-DTEND;TZID=America/Los_Angeles:20261207T190000
-DTSTAMP;TZID=America/Los_Angeles:20260212T122618
-UID:1842
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1842
-LAST-MODIFIED;TZID=America/Los_Angeles:20260212T122618
-LOCATION: -     
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Special Meeting of the Truckee Town Council
 DTSTART;TZID=America/Los_Angeles:20261207T170000
 DTEND;TZID=America/Los_Angeles:20261207T220000
@@ -5397,14 +5227,14 @@ LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Zoning Administrator Meeting 
+SUMMARY:Canceled: Zoning Administrator Meeting 
 DTSTART;TZID=America/Los_Angeles:20261202T130000
 DTEND;TZID=America/Los_Angeles:20261202T140000
-DTSTAMP;TZID=America/Los_Angeles:20240327T141432
+DTSTAMP;TZID=America/Los_Angeles:20261124T161156
 UID:1111
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1111
-LAST-MODIFIED;TZID=America/Los_Angeles:20240327T141432
+LAST-MODIFIED;TZID=America/Los_Angeles:20261124T161156
 LOCATION:<p>Prosser Room at Town Hall</p> - 10183 Truckee Airport Rd  Truc
  kee Ca 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
@@ -5413,76 +5243,12 @@ BEGIN:VEVENT
 SUMMARY:Public Art Commission of Truckee Meeting
 DTSTART;TZID=America/Los_Angeles:20261201T160000
 DTEND;TZID=America/Los_Angeles:20261201T180000
-DTSTAMP;TZID=America/Los_Angeles:20250325T100524
+DTSTAMP;TZID=America/Los_Angeles:20261125T102335
 UID:698
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=698
-LAST-MODIFIED;TZID=America/Los_Angeles:20250325T100524
+LAST-MODIFIED;TZID=America/Los_Angeles:20261125T102335
 LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day  Holiday Closure
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261126
-DTSTAMP;TZID=America/Los_Angeles:20260120T120704
-UID:1725
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1725
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120704
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Notice of Cancelation of the Truckee Town Council\, Redevelopment 
- Successor Agency\, and Financing Authority Meeting
-DTSTART;TZID=America/Los_Angeles:20261124T170000
-DTEND;TZID=America/Los_Angeles:20261124T220000
-DTSTAMP;TZID=America/Los_Angeles:20261103T154705
-UID:1797
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1797
-LAST-MODIFIED;TZID=America/Los_Angeles:20261103T154705
-LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Special Meeting of the Truckee Town Council
-DTSTART;TZID=America/Los_Angeles:20261123T170000
-DTEND;TZID=America/Los_Angeles:20261123T220000
-DTSTAMP;TZID=America/Los_Angeles:20261118T161430
-UID:1903
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1903
-LAST-MODIFIED;TZID=America/Los_Angeles:20261118T161430
-LOCATION:<p>1013 Perry Ranch Road&nbsp\;<br>Fredericksburg\, TX</p> - 1018
- 3 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Special Meeting of the Truckee Library Joint Powers Authority 
-DTSTART;TZID=America/Los_Angeles:20261123T140000
-DTEND;TZID=America/Los_Angeles:20261123T160000
-DTSTAMP;TZID=America/Los_Angeles:20261117T154009
-UID:1915
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1915
-LAST-MODIFIED;TZID=America/Los_Angeles:20261117T154009
-LOCATION:<p><u>Additional Location:</u><br>Nevada County - Eric Rood Gover
- nment Center&nbsp\;<br>Northstar Conference Room&nbsp\;<br>950 Maidu Avenu
- e<br>Nevada City\, CA</p> - 10183 Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
 END:VEVENT
 BEGIN:VEVENT
@@ -6672,41 +6438,16 @@ LOCATION:<p>The Council Chambers at Truckee Town Hall</p> - 10183 Truckee
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=34
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Zoning Administrator Meeting 
+SUMMARY:Canceled: Zoning Administrator Meeting 
 DTSTART;TZID=America/Los_Angeles:20261202T130000
 DTEND;TZID=America/Los_Angeles:20261202T140000
-DTSTAMP;TZID=America/Los_Angeles:20240327T141432
+DTSTAMP;TZID=America/Los_Angeles:20261124T161156
 UID:1111
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1111
-LAST-MODIFIED;TZID=America/Los_Angeles:20240327T141432
+LAST-MODIFIED;TZID=America/Los_Angeles:20261124T161156
 LOCATION:<p>Prosser Room at Town Hall</p> - 10183 Truckee Airport Rd  Truc
  kee Ca 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=34
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=34
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Special Meeting of the Truckee Town Council
-DTSTART;TZID=America/Los_Angeles:20261123T170000
-DTEND;TZID=America/Los_Angeles:20261123T220000
-DTSTAMP;TZID=America/Los_Angeles:20261118T161430
-UID:1903
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1903
-LAST-MODIFIED;TZID=America/Los_Angeles:20261118T161430
-LOCATION:<p>1013 Perry Ranch Road&nbsp\;<br>Fredericksburg\, TX</p> - 1018
- 3 Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=34
 END:VEVENT
 BEGIN:VEVENT
@@ -6947,18 +6688,6 @@ SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1880
 LAST-MODIFIED;TZID=America/Los_Angeles:20260512T160541
 LOCATION: - 10183 Truckee Airport Road Council Chambers Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=35
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
-LOCATION: -   Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=35
 END:VEVENT
 BEGIN:VEVENT
@@ -7361,28 +7090,16 @@ BEGIN:VEVENT
 SUMMARY:Public Art Commission of Truckee Meeting
 DTSTART;TZID=America/Los_Angeles:20261201T160000
 DTEND;TZID=America/Los_Angeles:20261201T180000
-DTSTAMP;TZID=America/Los_Angeles:20250325T100524
+DTSTAMP;TZID=America/Los_Angeles:20261125T102335
 UID:698
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=698
-LAST-MODIFIED;TZID=America/Los_Angeles:20250325T100524
+LAST-MODIFIED;TZID=America/Los_Angeles:20261125T102335
 LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=36
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=36
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
 DTSTART;VALUE=DATE:20291123
 DTEND;VALUE=DATE:20291123
 DTSTAMP;TZID=America/Los_Angeles:20260120T120833
@@ -7606,18 +7323,6 @@ UID:1679
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1679
 LAST-MODIFIED;TZID=America/Los_Angeles:20260120T121026
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
 LOCATION: -   Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=37
 END:VEVENT
@@ -7851,18 +7556,6 @@ URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=38
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=38
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
 DTSTART;VALUE=DATE:20291123
 DTEND;VALUE=DATE:20291123
 DTSTAMP;TZID=America/Los_Angeles:20260120T120833
@@ -8086,18 +7779,6 @@ UID:1679
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1679
 LAST-MODIFIED;TZID=America/Los_Angeles:20260120T121026
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=46
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
 LOCATION: -   Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=46
 END:VEVENT
@@ -8331,31 +8012,6 @@ URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=39
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=39
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Special Meeting of the Truckee Town Council
-DTSTART;TZID=America/Los_Angeles:20261123T170000
-DTEND;TZID=America/Los_Angeles:20261123T220000
-DTSTAMP;TZID=America/Los_Angeles:20261118T161430
-UID:1903
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1903
-LAST-MODIFIED;TZID=America/Los_Angeles:20261118T161430
-LOCATION:<p>1013 Perry Ranch Road&nbsp\;<br>Fredericksburg\, TX</p> - 1018
- 3 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=39
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
 DTSTART;VALUE=DATE:20291123
 DTEND;VALUE=DATE:20291123
 DTSTAMP;TZID=America/Los_Angeles:20260120T120833
@@ -8584,18 +8240,6 @@ URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=40
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=40
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
 DTSTART;VALUE=DATE:20291123
 DTEND;VALUE=DATE:20291123
 DTSTAMP;TZID=America/Los_Angeles:20260120T120833
@@ -8819,18 +8463,6 @@ UID:1679
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1679
 LAST-MODIFIED;TZID=America/Los_Angeles:20260120T121026
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=41
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
 LOCATION: -   Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=41
 END:VEVENT
@@ -9402,44 +9034,6 @@ URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=45
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=45
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Notice of Cancelation of the Truckee Town Council\, Redevelopment 
- Successor Agency\, and Financing Authority Meeting
-DTSTART;TZID=America/Los_Angeles:20261124T170000
-DTEND;TZID=America/Los_Angeles:20261124T220000
-DTSTAMP;TZID=America/Los_Angeles:20261103T154705
-UID:1797
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1797
-LAST-MODIFIED;TZID=America/Los_Angeles:20261103T154705
-LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=45
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Special Meeting of the Truckee Town Council
-DTSTART;TZID=America/Los_Angeles:20261123T170000
-DTEND;TZID=America/Los_Angeles:20261123T220000
-DTSTAMP;TZID=America/Los_Angeles:20261118T161430
-UID:1903
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1903
-LAST-MODIFIED;TZID=America/Los_Angeles:20261118T161430
-LOCATION:<p>1013 Perry Ranch Road&nbsp\;<br>Fredericksburg\, TX</p> - 1018
- 3 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=45
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
 DTSTART;VALUE=DATE:20291123
 DTEND;VALUE=DATE:20291123
 DTSTAMP;TZID=America/Los_Angeles:20260120T120833
@@ -9663,18 +9257,6 @@ UID:1679
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1679
 LAST-MODIFIED;TZID=America/Los_Angeles:20260120T121026
-LOCATION: -   Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=42
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Holiday Closure
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261127
-DTSTAMP;TZID=America/Los_Angeles:20260120T120833
-UID:1734
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1734
-LAST-MODIFIED;TZID=America/Los_Angeles:20260120T120833
 LOCATION: -   Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=42
 END:VEVENT
