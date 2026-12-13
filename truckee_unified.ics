@@ -5,30 +5,6 @@ X-WR-CALDESC:Unified calendar from 24 Town of Truckee calendars
 X-WR-CALNAME:Town of Truckee - All Events
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-SUMMARY:Truckee Tahoe Homeless Advisory Coalition Meeting
-DTSTART;TZID=America/Los_Angeles:20261209T170000
-DTEND;TZID=America/Los_Angeles:20261209T190000
-DTSTAMP;TZID=America/Los_Angeles:20260512T160541
-UID:1880
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1880
-LAST-MODIFIED;TZID=America/Los_Angeles:20260512T160541
-LOCATION: - 10183 Truckee Airport Road Council Chambers Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Special Meeting of the Truckee Town Council
-DTSTART;TZID=America/Los_Angeles:20261207T170000
-DTEND;TZID=America/Los_Angeles:20261207T220000
-DTSTAMP;TZID=America/Los_Angeles:20261204T093332
-UID:1905
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1905
-LAST-MODIFIED;TZID=America/Los_Angeles:20261204T093332
-LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=26
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Truckee Home Access Program Buyer Workshop
 DTSTART;TZID=America/Los_Angeles:20261214T180000
 DTEND;TZID=America/Los_Angeles:20261214T190000
@@ -39,18 +15,6 @@ DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1842
 LAST-MODIFIED;TZID=America/Los_Angeles:20261124T110412
 LOCATION: -     
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=44
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Special Meeting of the Truckee Town Council
-DTSTART;TZID=America/Los_Angeles:20261207T170000
-DTEND;TZID=America/Los_Angeles:20261207T220000
-DTSTAMP;TZID=America/Los_Angeles:20261204T093332
-UID:1905
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1905
-LAST-MODIFIED;TZID=America/Los_Angeles:20261204T093332
-LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=29
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Public Art Commission of Truckee Meeting
@@ -221,28 +185,18 @@ LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=24
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Special Meeting of the Truckee Town Council
-DTSTART;TZID=America/Los_Angeles:20261207T170000
-DTEND;TZID=America/Los_Angeles:20261207T220000
-DTSTAMP;TZID=America/Los_Angeles:20261204T093332
-UID:1905
+SUMMARY:Truckee Library Joint Powers Authority Meeting
+DTSTART;TZID=America/Los_Angeles:20261216T130000
+DTEND;TZID=America/Los_Angeles:20261216T150000
+DTSTAMP;TZID=America/Los_Angeles:20261211T094030
+UID:1825
 SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1905
-LAST-MODIFIED;TZID=America/Los_Angeles:20261204T093332
-LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
+DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1825
+LAST-MODIFIED;TZID=America/Los_Angeles:20261211T094030
+LOCATION:<p><u>Additional Location:</u><br>Nevada County - Eric Rood Gover
+ nment Center&nbsp\;<br>Northstar Conference Room&nbsp\;<br>950 Maidu Avenu
+ e<br>Nevada City\, CA</p> - 10183 Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=24
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Special Meeting of the Truckee Town Council
-DTSTART;TZID=America/Los_Angeles:20261207T170000
-DTEND;TZID=America/Los_Angeles:20261207T220000
-DTSTAMP;TZID=America/Los_Angeles:20261204T093332
-UID:1905
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1905
-LAST-MODIFIED;TZID=America/Los_Angeles:20261204T093332
-LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=30
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Truckee Home Access Program Buyer Workshop
@@ -293,28 +247,16 @@ LOCATION: -
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=31
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Special Meeting of the Truckee Town Council
-DTSTART;TZID=America/Los_Angeles:20261207T170000
-DTEND;TZID=America/Los_Angeles:20261207T220000
-DTSTAMP;TZID=America/Los_Angeles:20261204T093332
-UID:1905
+SUMMARY:Christmas Tree Recycling
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270122
+DTSTAMP;TZID=America/Los_Angeles:20261208T162820
+UID:1916
 SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1905
-LAST-MODIFIED;TZID=America/Los_Angeles:20261204T093332
-LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=31
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Special Meeting of the Truckee Town Council
-DTSTART;TZID=America/Los_Angeles:20261207T170000
-DTEND;TZID=America/Los_Angeles:20261207T220000
-DTSTAMP;TZID=America/Los_Angeles:20261204T093332
-UID:1905
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1905
-LAST-MODIFIED;TZID=America/Los_Angeles:20261204T093332
-LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=33
+DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1916
+LAST-MODIFIED;TZID=America/Los_Angeles:20261208T162820
+LOCATION: -   Truckee CA 96161
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=47
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Christmas Eve 
@@ -2271,15 +2213,15 @@ LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Truckee Town Council\, Redevelopment Successor Agency\, and Financ
- ing Authority Meeting
+SUMMARY:Notice of Cancelation Truckee Town Council\, Redevelopment Success
+ or Agency\, and Financing Authority Meeting
 DTSTART;TZID=America/Los_Angeles:20270126T170000
 DTEND;TZID=America/Los_Angeles:20270126T220000
-DTSTAMP;TZID=America/Los_Angeles:20251229T160538
+DTSTAMP;TZID=America/Los_Angeles:20261211T120344
 UID:1799
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1799
-LAST-MODIFIED;TZID=America/Los_Angeles:20251229T160538
+LAST-MODIFIED;TZID=America/Los_Angeles:20261211T120344
 LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
 END:VEVENT
@@ -2436,14 +2378,26 @@ LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Zoning Administrator Meeting 
+SUMMARY:Christmas Tree Recycling
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270122
+DTSTAMP;TZID=America/Los_Angeles:20261208T162820
+UID:1916
+SEQUENCE:0
+DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1916
+LAST-MODIFIED;TZID=America/Los_Angeles:20261208T162820
+LOCATION: -   Truckee CA 96161
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Canceled: Zoning Administrator Meeting 
 DTSTART;TZID=America/Los_Angeles:20261216T130000
 DTEND;TZID=America/Los_Angeles:20261216T140000
-DTSTAMP;TZID=America/Los_Angeles:20240411T135555
+DTSTAMP;TZID=America/Los_Angeles:20261209T162857
 UID:1217
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1217
-LAST-MODIFIED;TZID=America/Los_Angeles:20240411T135555
+LAST-MODIFIED;TZID=America/Los_Angeles:20261209T162857
 LOCATION:<p>The Prosser Room at Truckee Town Hall</p> - 10183 Truckee Airp
  ort Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
@@ -2452,25 +2406,25 @@ BEGIN:VEVENT
 SUMMARY:Truckee Library Joint Powers Authority Meeting
 DTSTART;TZID=America/Los_Angeles:20261216T130000
 DTEND;TZID=America/Los_Angeles:20261216T150000
-DTSTAMP;TZID=America/Los_Angeles:20260107T115700
+DTSTAMP;TZID=America/Los_Angeles:20261211T094030
 UID:1825
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1825
-LAST-MODIFIED;TZID=America/Los_Angeles:20260107T115700
+LAST-MODIFIED;TZID=America/Los_Angeles:20261211T094030
 LOCATION:<p><u>Additional Location:</u><br>Nevada County - Eric Rood Gover
  nment Center&nbsp\;<br>Northstar Conference Room&nbsp\;<br>950 Maidu Avenu
  e<br>Nevada City\, CA</p> - 10183 Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Planning Commission Meeting
+SUMMARY:Canceled: Planning Commission Meeting
 DTSTART;TZID=America/Los_Angeles:20261215T170000
 DTEND;TZID=America/Los_Angeles:20261215T220000
-DTSTAMP;TZID=America/Los_Angeles:20240515T131641
+DTSTAMP;TZID=America/Los_Angeles:20261209T162654
 UID:1165
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1165
-LAST-MODIFIED;TZID=America/Los_Angeles:20240515T131641
+LAST-MODIFIED;TZID=America/Los_Angeles:20261209T162654
 LOCATION:<p>The Council Chambers at Truckee Town Hall.&nbsp\;</p> - 10183 
  Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
@@ -2485,69 +2439,6 @@ SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1842
 LAST-MODIFIED;TZID=America/Los_Angeles:20261124T110412
 LOCATION: -     
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Truckee Tahoe Homeless Advisory Coalition Meeting
-DTSTART;TZID=America/Los_Angeles:20261209T170000
-DTEND;TZID=America/Los_Angeles:20261209T190000
-DTSTAMP;TZID=America/Los_Angeles:20260512T160541
-UID:1880
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1880
-LAST-MODIFIED;TZID=America/Los_Angeles:20260512T160541
-LOCATION: - 10183 Truckee Airport Road Council Chambers Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Canceled: Historic Preservation Advisory Commission 
-DTSTART;TZID=America/Los_Angeles:20261209T080000
-DTEND;TZID=America/Los_Angeles:20261209T100000
-DTSTAMP;TZID=America/Los_Angeles:20261203T111753
-UID:1269
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1269
-LAST-MODIFIED;TZID=America/Los_Angeles:20261203T111753
-LOCATION:<p id="isPasted">&nbsp\;The Council Chambers at Truckee Town Hall
- &nbsp\;</p> - 10183 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Historic Preservation Workshop
-DTSTART;TZID=America/Los_Angeles:20261208T173000
-DTEND;TZID=America/Los_Angeles:20261208T193000
-DTSTAMP;TZID=America/Los_Angeles:20261116T160002
-UID:1914
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1914
-LAST-MODIFIED;TZID=America/Los_Angeles:20261116T160002
-LOCATION:<p>The Council Chambers at Truckee Town Hall</p> - 10183 Truckee 
- Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Notice of Cancelation of the Truckee Town Council\, Redevelopment 
- Successor Agency\, and Financing Authority Meeting
-DTSTART;TZID=America/Los_Angeles:20261208T170000
-DTEND;TZID=America/Los_Angeles:20261208T220000
-DTSTAMP;TZID=America/Los_Angeles:20261103T155835
-UID:1773
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1773
-LAST-MODIFIED;TZID=America/Los_Angeles:20261103T155835
-LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Special Meeting of the Truckee Town Council
-DTSTART;TZID=America/Los_Angeles:20261207T170000
-DTEND;TZID=America/Los_Angeles:20261207T220000
-DTSTAMP;TZID=America/Los_Angeles:20261204T093332
-UID:1905
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1905
-LAST-MODIFIED;TZID=America/Los_Angeles:20261204T093332
-LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
 END:VEVENT
 BEGIN:VEVENT
@@ -3457,80 +3348,30 @@ LOCATION:<p>Prosser Room at Town Hall</p> - 10183 Truckee Airport Rd  Truc
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=34
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Zoning Administrator Meeting 
+SUMMARY:Canceled: Zoning Administrator Meeting 
 DTSTART;TZID=America/Los_Angeles:20261216T130000
 DTEND;TZID=America/Los_Angeles:20261216T140000
-DTSTAMP;TZID=America/Los_Angeles:20240411T135555
+DTSTAMP;TZID=America/Los_Angeles:20261209T162857
 UID:1217
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1217
-LAST-MODIFIED;TZID=America/Los_Angeles:20240411T135555
+LAST-MODIFIED;TZID=America/Los_Angeles:20261209T162857
 LOCATION:<p>The Prosser Room at Truckee Town Hall</p> - 10183 Truckee Airp
  ort Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=34
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Planning Commission Meeting
+SUMMARY:Canceled: Planning Commission Meeting
 DTSTART;TZID=America/Los_Angeles:20261215T170000
 DTEND;TZID=America/Los_Angeles:20261215T220000
-DTSTAMP;TZID=America/Los_Angeles:20240515T131641
+DTSTAMP;TZID=America/Los_Angeles:20261209T162654
 UID:1165
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1165
-LAST-MODIFIED;TZID=America/Los_Angeles:20240515T131641
+LAST-MODIFIED;TZID=America/Los_Angeles:20261209T162654
 LOCATION:<p>The Council Chambers at Truckee Town Hall.&nbsp\;</p> - 10183 
  Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=34
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Canceled: Historic Preservation Advisory Commission 
-DTSTART;TZID=America/Los_Angeles:20261209T080000
-DTEND;TZID=America/Los_Angeles:20261209T100000
-DTSTAMP;TZID=America/Los_Angeles:20261203T111753
-UID:1269
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1269
-LAST-MODIFIED;TZID=America/Los_Angeles:20261203T111753
-LOCATION:<p id="isPasted">&nbsp\;The Council Chambers at Truckee Town Hall
- &nbsp\;</p> - 10183 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=34
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Historic Preservation Workshop
-DTSTART;TZID=America/Los_Angeles:20261208T173000
-DTEND;TZID=America/Los_Angeles:20261208T193000
-DTSTAMP;TZID=America/Los_Angeles:20261116T160002
-UID:1914
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1914
-LAST-MODIFIED;TZID=America/Los_Angeles:20261116T160002
-LOCATION:<p>The Council Chambers at Truckee Town Hall</p> - 10183 Truckee 
- Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=34
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Special Meeting of the Truckee Town Council
-DTSTART;TZID=America/Los_Angeles:20261207T170000
-DTEND;TZID=America/Los_Angeles:20261207T220000
-DTSTAMP;TZID=America/Los_Angeles:20261204T093332
-UID:1905
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1905
-LAST-MODIFIED;TZID=America/Los_Angeles:20261204T093332
-LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=34
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Truckee Tahoe Homeless Advisory Coalition Meeting
-DTSTART;TZID=America/Los_Angeles:20261209T170000
-DTEND;TZID=America/Los_Angeles:20261209T190000
-DTSTAMP;TZID=America/Los_Angeles:20260512T160541
-UID:1880
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1880
-LAST-MODIFIED;TZID=America/Los_Angeles:20260512T160541
-LOCATION: - 10183 Truckee Airport Road Council Chambers Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=35
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Public Art Commission of Truckee Meeting
@@ -3699,42 +3540,6 @@ DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=699
 LAST-MODIFIED;TZID=America/Los_Angeles:20250325T100524
 LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=36
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Special Meeting of the Truckee Town Council
-DTSTART;TZID=America/Los_Angeles:20261207T170000
-DTEND;TZID=America/Los_Angeles:20261207T220000
-DTSTAMP;TZID=America/Los_Angeles:20261204T093332
-UID:1905
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1905
-LAST-MODIFIED;TZID=America/Los_Angeles:20261204T093332
-LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=38
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Special Meeting of the Truckee Town Council
-DTSTART;TZID=America/Los_Angeles:20261207T170000
-DTEND;TZID=America/Los_Angeles:20261207T220000
-DTSTAMP;TZID=America/Los_Angeles:20261204T093332
-UID:1905
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1905
-LAST-MODIFIED;TZID=America/Los_Angeles:20261204T093332
-LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=39
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Special Meeting of the Truckee Town Council
-DTSTART;TZID=America/Los_Angeles:20261207T170000
-DTEND;TZID=America/Los_Angeles:20261207T220000
-DTSTAMP;TZID=America/Los_Angeles:20261204T093332
-UID:1905
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1905
-LAST-MODIFIED;TZID=America/Los_Angeles:20261204T093332
-LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=41
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Truckee Town Council\, Redevelopment Successor Agency\, and Financ
@@ -4023,16 +3828,108 @@ LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=45
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Truckee Town Council\, Redevelopment Successor Agency\, and Financ
- ing Authority Meeting
+SUMMARY:Truckee Town Council Workshop 
+DTSTART;TZID=America/Los_Angeles:20270127T090000
+DTEND;TZID=America/Los_Angeles:20270127T170000
+DTSTAMP;TZID=America/Los_Angeles:20261211T113440
+UID:1918
+SEQUENCE:0
+DESCRIPTION:Workshop Day 2 https://www.townoftruckee.gov/calendar.aspx?EID
+ =1918
+LAST-MODIFIED;TZID=America/Los_Angeles:20261211T113440
+LOCATION:<p><span data-pasted="true" style="box-sizing: initial\; letter-s
+ pacing: normal\; margin: 0px\; padding: 0px\; border: 0px\; font-weight: 4
+ 00\; font-style: normal\; font-size: 17px\; font-family: Arial\, Helvetica
+ \, sans-serif\; vertical-align: baseline\; outline: 0px\; font-variant-lig
+ atures: normal\; font-variant-caps: normal\; orphans: 2\; text-indent: 0px
+ \; text-transform: none\; widows: 2\; word-spacing: 0px\; -webkit-text-str
+ oke-width: 0px\; white-space: pre-wrap\; background-color: rgb(255\, 255\,
+  255)\; text-decoration-thickness: initial\; text-decoration-style: initia
+ l\; text-decoration-color: initial\; color: rgb(0\, 0\, 0)\; text-align: r
+ ight\; float: none\; display: inline !important\;">Gravity Haus</span><br 
+ style="box-sizing: initial\; letter-spacing: 1px\; color: rgb(51\, 51\, 51
+ )\; font-family: Arial\; font-size: 15.2px\; font-style: normal\; font-var
+ iant-ligatures: normal\; font-variant-caps: normal\; font-weight: 400\; or
+ phans: 2\; text-align: start\; text-indent: 0px\; text-transform: none\; w
+ idows: 2\; word-spacing: 0px\; -webkit-text-stroke-width: 0px\; white-spac
+ e: normal\; background-color: rgb(255\, 255\, 255)\; text-decoration-thick
+ ness: initial\; text-decoration-style: initial\; text-decoration-color: in
+ itial\;"><span style="box-sizing: initial\; letter-spacing: normal\; margi
+ n: 0px\; padding: 0px\; border: 0px\; font-weight: 400\; font-style: norma
+ l\; font-size: 17px\; font-family: Arial\, Helvetica\, sans-serif\; vertic
+ al-align: baseline\; outline: 0px\; font-variant-ligatures: normal\; font-
+ variant-caps: normal\; orphans: 2\; text-indent: 0px\; text-transform: non
+ e\; widows: 2\; word-spacing: 0px\; -webkit-text-stroke-width: 0px\; white
+ -space: pre-wrap\; background-color: rgb(255\, 255\, 255)\; text-decoratio
+ n-thickness: initial\; text-decoration-style: initial\; text-decoration-co
+ lor: initial\; color: rgb(0\, 0\, 0)\; text-align: right\; float: none\; d
+ isplay: inline !important\;">10918 Brockway Road</span><br style="box-sizi
+ ng: initial\; letter-spacing: 1px\; color: rgb(51\, 51\, 51)\; font-family
+ : Arial\; font-size: 15.2px\; font-style: normal\; font-variant-ligatures:
+  normal\; font-variant-caps: normal\; font-weight: 400\; orphans: 2\; text
+ -align: start\; text-indent: 0px\; text-transform: none\; widows: 2\; word
+ -spacing: 0px\; -webkit-text-stroke-width: 0px\; white-space: normal\; bac
+ kground-color: rgb(255\, 255\, 255)\; text-decoration-thickness: initial\;
+  text-decoration-style: initial\; text-decoration-color: initial\;"><span 
+ style="box-sizing: initial\; letter-spacing: normal\; margin: 0px\; paddin
+ g: 0px\; border: 0px\; font-weight: 400\; font-style: normal\; font-size: 
+ 17px\; font-family: Arial\, Helvetica\, sans-serif\; vertical-align: basel
+ ine\; outline: 0px\; font-variant-ligatures: normal\; font-variant-caps: n
+ ormal\; orphans: 2\; text-indent: 0px\; text-transform: none\; widows: 2\;
+  word-spacing: 0px\; -webkit-text-stroke-width: 0px\; white-space: pre-wra
+ p\; background-color: rgb(255\, 255\, 255)\; text-decoration-thickness: in
+ itial\; text-decoration-style: initial\; text-decoration-color: initial\; 
+ color: rgb(0\, 0\, 0)\; text-align: right\; float: none\; display: inline 
+ !important\;">Truckee\, CA 96161</span></p> -   Truckee CA 96161
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=45
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Notice of Cancelation Truckee Town Council\, Redevelopment Success
+ or Agency\, and Financing Authority Meeting
 DTSTART;TZID=America/Los_Angeles:20270126T170000
 DTEND;TZID=America/Los_Angeles:20270126T220000
-DTSTAMP;TZID=America/Los_Angeles:20251229T160538
+DTSTAMP;TZID=America/Los_Angeles:20261211T120344
 UID:1799
 SEQUENCE:0
 DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1799
-LAST-MODIFIED;TZID=America/Los_Angeles:20251229T160538
+LAST-MODIFIED;TZID=America/Los_Angeles:20261211T120344
 LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=45
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Truckee Town Council Workshop 
+DTSTART;TZID=America/Los_Angeles:20270126T090000
+DTEND;TZID=America/Los_Angeles:20270126T170000
+DTSTAMP;TZID=America/Los_Angeles:20261211T121016
+UID:1917
+SEQUENCE:0
+DESCRIPTION:Workshop Day 1 https://www.townoftruckee.gov/calendar.aspx?EID
+ =1917
+LAST-MODIFIED;TZID=America/Los_Angeles:20261211T121016
+LOCATION:<p><span style="color: rgb(0\, 0\, 0)\; font-family: Arial\, Helv
+ etica\, sans-serif\; font-size: 17px\; font-style: normal\; font-variant-l
+ igatures: normal\; font-variant-caps: normal\; font-weight: 400\; letter-s
+ pacing: normal\; orphans: 2\; text-align: right\; text-indent: 0px\; text-
+ transform: none\; widows: 2\; word-spacing: 0px\; -webkit-text-stroke-widt
+ h: 0px\; white-space: pre-wrap\; text-decoration-thickness: initial\; text
+ -decoration-style: initial\; text-decoration-color: initial\; display: inl
+ ine !important\; float: none\;" data-pasted="true">Gravity Haus</span><br>
+ <span style="color: rgb(0\, 0\, 0)\; font-family: Arial\, Helvetica\, sans
+ -serif\; font-size: 17px\; font-style: normal\; font-variant-ligatures: no
+ rmal\; font-variant-caps: normal\; font-weight: 400\; letter-spacing: norm
+ al\; orphans: 2\; text-align: right\; text-indent: 0px\; text-transform: n
+ one\; widows: 2\; word-spacing: 0px\; -webkit-text-stroke-width: 0px\; whi
+ te-space: pre-wrap\; text-decoration-thickness: initial\; text-decoration-
+ style: initial\; text-decoration-color: initial\; display: inline !importa
+ nt\; float: none\;">10918 Brockway Road</span><br><span style="color: rgb(
+ 0\, 0\, 0)\; font-family: Arial\, Helvetica\, sans-serif\; font-size: 17px
+ \; font-style: normal\; font-variant-ligatures: normal\; font-variant-caps
+ : normal\; font-weight: 400\; letter-spacing: normal\; orphans: 2\; text-a
+ lign: right\; text-indent: 0px\; text-transform: none\; widows: 2\; word-s
+ pacing: 0px\; -webkit-text-stroke-width: 0px\; white-space: pre-wrap\; tex
+ t-decoration-thickness: initial\; text-decoration-style: initial\; text-de
+ coration-color: initial\; display: inline !important\; float: none\;">Truc
+ kee\, CA 96161</span></p> -   Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=45
 END:VEVENT
 BEGIN:VEVENT
@@ -4060,42 +3957,5 @@ DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1798
 LAST-MODIFIED;TZID=America/Los_Angeles:20261103T161919
 LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=45
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Notice of Cancelation of the Truckee Town Council\, Redevelopment 
- Successor Agency\, and Financing Authority Meeting
-DTSTART;TZID=America/Los_Angeles:20261208T170000
-DTEND;TZID=America/Los_Angeles:20261208T220000
-DTSTAMP;TZID=America/Los_Angeles:20261103T155835
-UID:1773
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1773
-LAST-MODIFIED;TZID=America/Los_Angeles:20261103T155835
-LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=45
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Special Meeting of the Truckee Town Council
-DTSTART;TZID=America/Los_Angeles:20261207T170000
-DTEND;TZID=America/Los_Angeles:20261207T220000
-DTSTAMP;TZID=America/Los_Angeles:20261204T093332
-UID:1905
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1905
-LAST-MODIFIED;TZID=America/Los_Angeles:20261204T093332
-LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=45
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Special Meeting of the Truckee Town Council
-DTSTART;TZID=America/Los_Angeles:20261207T170000
-DTEND;TZID=America/Los_Angeles:20261207T220000
-DTSTAMP;TZID=America/Los_Angeles:20261204T093332
-UID:1905
-SEQUENCE:0
-DESCRIPTION: https://www.townoftruckee.gov/calendar.aspx?EID=1905
-LAST-MODIFIED;TZID=America/Los_Angeles:20261204T093332
-LOCATION: - 10183 Truckee Airport Road  Truckee CA 96161
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=42
 END:VEVENT
 END:VCALENDAR
